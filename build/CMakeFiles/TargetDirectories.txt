@@ -1,0 +1,7 @@
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/doiPET.dir
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/edit_cache.dir
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/rebuild_cache.dir
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/list_install_components.dir
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/install.dir
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/install/local.dir
+/home/Ryan-Diferensial/mustafa/doiPET/build/CMakeFiles/install/strip.dir
